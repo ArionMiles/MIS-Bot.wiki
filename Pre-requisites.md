@@ -38,3 +38,5 @@ vagrant ssh
 ```
 
 When you're done doing docker stuff, you can type `exit` to come out of the Ubuntu VM and then run `vagrant halt` to shutdown the VM.
+
+[Now head to the next step.](https://github.com/ArionMiles/MIS-Bot/wiki/Development-Setup)
