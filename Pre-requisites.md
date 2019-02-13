@@ -1,5 +1,3 @@
-# Pre-requisites
-
 ## Telegram
 You need a Telegram Bot Token, which you can get by messaging [Botfather](https://t.me/botfather) on Telegram. You can get your chat ID by asking BotFather anytime, but for now, save your bot token somewhere because we will require it in the next steps.
 
