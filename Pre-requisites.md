@@ -1,5 +1,5 @@
 ## Telegram
-You need a Telegram Bot Token, which you can get by messaging [Botfather](https://t.me/botfather) on Telegram. You can get your chat ID by asking BotFather anytime, but for now, save your bot token somewhere because we will require it in the next steps.
+You need a Telegram Bot Token, which you can get by messaging [Botfather](https://t.me/botfather) on Telegram. You can get your bot token by asking BotFather anytime, but for now, save your bot token somewhere because we will require it in the next steps.
 
 Since you're gonna run the bot, you are the administrator of the bot. You require your telegram chat ID to use admin commands like `/push`, `/revert`, etc. To get your chat ID, message [FalconGate](https://telegram.me/FalconGate_Bot) with the command `/get_my_id` and save the 9-digit number that comes back, we will require this in the next steps.
 
