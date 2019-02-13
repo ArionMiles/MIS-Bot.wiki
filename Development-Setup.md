@@ -1,3 +1,19 @@
+## Cloning the repository
+Clone the repository by running (in `Documents` or some other directory, whichever you created the vagrant VM in the previous step):
+```
+https://github.com/ArionMiles/MIS-Bot/
+```
+
+Open the project directory in terminal with
+```
+cd MIS-Bot/
+```
+
+Run the below command to create folders which will be required by our bot:
+```
+mkdir -p files/captcha/
+```
+
 ## Setting environment variables
 
 Rename `example.env` to `.env`:
