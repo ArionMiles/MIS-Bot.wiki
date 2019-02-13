@@ -29,8 +29,9 @@ Enter `SPLASH_INSTANCE` as `http://splash:8050`
 If you're testing this locally, change DEBUG value to `True` in [this file](https://github.com/ArionMiles/MIS-Bot/blob/master/mis-bot/telegram_bot.py#L147) which allows you to use long-polling instead of webhooks and makes development easier.
 
 ## Running with Webhooks
+If you're gonna deploy this on a remote server, and are expecting lots of users, it's better to use webhooks rather than long-polling.
 
-Generate SSL certificates. Telegram servers communicate only via HTTPS, with long polling, the telegram servers take care of it, but since we're using webhooks, we need to take care of it. We'll be using a self-signed certificate. To create a self-signed SSL certificate using openssl, run the following command:
+You need SSL certificates in order to use webhooks. Telegram servers communicate only via HTTPS, with long polling, the telegram servers take care of it, but since we're using webhooks, we need to take care of it. We'll be using a self-signed certificate. To create a self-signed SSL certificate using openssl, run the following command:
 
 ```
 openssl req -newkey rsa:2048 -sha256 -nodes -keyout private.key -x509 -days 3650 -out cert.pem
