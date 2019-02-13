@@ -1,12 +1,4 @@
-## Windows
-I recommend using the Windows Subsystem for Linux (WSL) if you're on Windows 10 to run this project.
-[Here's a guide on how to turn on WSL on your Windows 10 computer.](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
-
-After you've installed it, everything's same as [Linux](#Linux)
-
-## Linux
-
-### Setting environment variables
+## Setting environment variables
 
 Rename `example.env` to `.env`:
 ```
@@ -16,11 +8,11 @@ Edit `.env` and enter your Bot Token, your Chat ID (See Pre-requisites page), an
 
 Enter `SPLASH_INSTANCE` as `http://splash:8050`
 
-### Running with Long Polling
+## Running with Long Polling
 
 If you're testing this locally, change DEBUG value to `True` in [this file](https://github.com/ArionMiles/MIS-Bot/blob/master/mis-bot/telegram_bot.py#L147) which allows you to use long-polling instead of webhooks and makes development easier.
 
-### Running with Webhooks
+## Running with Webhooks
 
 Generate SSL certificates. Telegram servers communicate only via HTTPS, with long polling, the telegram servers take care of it, but since we're using webhooks, we need to take care of it. We'll be using a self-signed certificate. To create a self-signed SSL certificate using openssl, run the following command:
 
@@ -36,7 +28,7 @@ Move the `private.key` and `cert.pem` generated to the `files/` directory so tha
 mv private.key cert.pem files/
 ```
 
-### Running the docker container
+## Running the docker container
 On the first run, docker will build an image for our container, it can take significant amount of time depending on your internet connection, so wait while docker downloads the python, splash images and installs all the dependencies.
 
 Start the container by running this from the root directory of the project:
@@ -45,3 +37,5 @@ docker-compose up
 ```
 
 and after everything is installed, the bot should be up.
+
+Cool! Now you've got the bot running, start experimenting, create new features, the possibilities are endless!
